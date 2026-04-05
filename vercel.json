@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/s3-proxy/:path*",
+      "destination": "https://wubble-api-outputs-prod.s3.ap-southeast-1.amazonaws.com/:path*"
+    }
+  ]
+}
